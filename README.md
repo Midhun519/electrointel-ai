@@ -22,9 +22,9 @@ npm ci
 npm run dev
 ```
 
-Open http://localhost:5173. Vite proxies API requests to the local backend. SQLite and PDFs are stored under backend/data by default.
+Open https://electrointel.vercel.app/. Vite proxies API requests to the local backend. SQLite and PDFs are stored under backend/data by default.
 
-Alternatively, run `docker compose -f compose.yml up --build` from the project root and open http://localhost:8080. The container includes ngspice. The compose password is intended for local development.
+Alternatively, run `docker compose -f compose.yml up --build` from the project root and open https://electrointel.vercel.app/. The container includes ngspice. The compose password is intended for local development.
 
 ## Workflows
 
