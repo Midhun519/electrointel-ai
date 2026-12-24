@@ -1,0 +1,113 @@
+{
+  "name": "Multi-vendor datasheet retrieval",
+  "top_k": 3,
+  "documents": {
+    "ti_csd18540q5b": {
+      "source": "https://www.ti.com/lit/ds/symlink/csd18540q5b.pdf"
+    },
+    "espressif_esp32_c3": {
+      "source": "https://documentation.espressif.com/esp32-c3_datasheet_en.pdf"
+    },
+    "st_stm32f401re": {
+      "source": "https://www.st.com/resource/en/datasheet/stm32f401re.pdf"
+    }
+  },
+  "cases": [
+    {
+      "id": "mosfet_drain_source_voltage",
+      "document": "ti_csd18540q5b",
+      "question": "What is the drain-source voltage rating?",
+      "expected_pages": [1],
+      "expected_terms": ["vds", "60"]
+    },
+    {
+      "id": "mosfet_continuous_drain_current",
+      "document": "ti_csd18540q5b",
+      "question": "What is the maximum continuous drain current?",
+      "expected_pages": [1],
+      "expected_terms": ["continuous", "drain", "current"]
+    },
+    {
+      "id": "mosfet_rds_condition",
+      "document": "ti_csd18540q5b",
+      "question": "What is RDS(on) at VGS 4.5 V?",
+      "expected_pages": [1, 3],
+      "expected_terms": ["resistance", "4.5"]
+    },
+    {
+      "id": "mosfet_total_gate_charge",
+      "document": "ti_csd18540q5b",
+      "question": "What is the total gate charge at 10 V?",
+      "expected_pages": [1, 3],
+      "expected_terms": ["qg", "41"]
+    },
+    {
+      "id": "mosfet_package",
+      "document": "ti_csd18540q5b",
+      "question": "What package does this MOSFET use?",
+      "expected_pages": [1],
+      "expected_terms": ["son", "5-mm", "6-mm"]
+    },
+    {
+      "id": "esp32_cpu_frequency",
+      "document": "espressif_esp32_c3",
+      "question": "What is the ESP32-C3 maximum CPU clock speed?",
+      "expected_pages": [3, 33],
+      "expected_terms": ["160", "MHz"]
+    },
+    {
+      "id": "esp32_package",
+      "document": "espressif_esp32_c3",
+      "question": "Which package is listed on the ESP32-C3 datasheet cover?",
+      "expected_pages": [1, 12],
+      "expected_terms": ["QFN32", "5"]
+    },
+    {
+      "id": "esp32_gpio_count",
+      "document": "espressif_esp32_c3",
+      "question": "How many programmable GPIO pins are available on ESP32-C3?",
+      "expected_pages": [4, 36],
+      "expected_terms": ["GPIO", "22"]
+    },
+    {
+      "id": "esp32_sram_capacity",
+      "document": "espressif_esp32_c3",
+      "question": "How much SRAM is available?",
+      "expected_pages": [4],
+      "expected_terms": ["SRAM", "400"]
+    },
+    {
+      "id": "stm32_max_clock",
+      "document": "st_stm32f401re",
+      "question": "What is the maximum CPU core frequency of STM32F401RE?",
+      "expected_pages": [1, 10],
+      "expected_terms": ["84", "MHz"]
+    },
+    {
+      "id": "stm32_flash_capacity",
+      "document": "st_stm32f401re",
+      "question": "How much flash memory does STM32F401RE have?",
+      "expected_pages": [1, 16],
+      "expected_terms": ["512", "Kbytes"]
+    },
+    {
+      "id": "stm32_sram_capacity",
+      "document": "st_stm32f401re",
+      "question": "How much SRAM does STM32F401RE have?",
+      "expected_pages": [1, 16],
+      "expected_terms": ["96", "Kbytes"]
+    },
+    {
+      "id": "stm32_supply_voltage",
+      "document": "st_stm32f401re",
+      "question": "What VDD range applies when the internal supervisor is disabled?",
+      "expected_pages": [19],
+      "expected_terms": ["1.7", "3.6", "disabled"]
+    }
+  ],
+  "scanned_pdf_check": {
+    "covered_by": "backend/tests/test_services.py::test_scanned_pdf_has_no_searchable_text_without_ocr",
+    "expected_text_pages": 0,
+    "expected_search_matches": 0
+  }
+}

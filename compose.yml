@@ -1,0 +1,32 @@
+services:
+  database:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: electrointel
+      POSTGRES_USER: electrointel
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-local-development}
+    volumes:
+      - database:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U electrointel"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  backend:
+    build: ./backend
+    environment:
+      DATABASE_URL: postgresql://electrointel:${POSTGRES_PASSWORD:-local-development}@database:5432/electrointel
+    depends_on:
+      database:
+        condition: service_healthy
+    volumes:
+      - documents:/app/data
+  frontend:
+    build: ./frontend
+    ports:
+      - "8080:80"
+    depends_on:
+      - backend
+volumes:
+  database:
+  documents:

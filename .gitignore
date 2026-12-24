@@ -1,0 +1,16 @@
+.vercel
+.env*
+!.env.example
+**/node_modules/
+**/dist/
+**/__pycache__/
+**/.pytest_cache/
+**/.venv/
+*.tsbuildinfo
+backend/data/
+*.sqlite3
+*.pem
+*.key
+frontend/fixture-preview.png
+frontend/ocr-demo.pdf
+backend/benchmarks/independent_pdfs/

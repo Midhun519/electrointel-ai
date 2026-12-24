@@ -1,0 +1,477 @@
+{
+  "total": 16,
+  "totals": {
+    "lexical": 15,
+    "learned": 14,
+    "production": 13
+  },
+  "results": [
+    {
+      "document": "ne555",
+      "question": "NE555 timing range",
+      "expected": [
+        1
+      ],
+      "ranks": {
+        "lexical": [
+          18,
+          19,
+          4
+        ],
+        "learned": [
+          18,
+          19,
+          4
+        ],
+        "production": [
+          1,
+          1,
+          2
+        ]
+      },
+      "hits": {
+        "lexical": false,
+        "learned": false,
+        "production": true
+      }
+    },
+    {
+      "document": "ne555",
+      "question": "NE555 output current capability",
+      "expected": [
+        1,
+        6
+      ],
+      "ranks": {
+        "lexical": [
+          1,
+          3,
+          4
+        ],
+        "learned": [
+          4,
+          8,
+          10
+        ],
+        "production": [
+          5,
+          17,
+          17
+        ]
+      },
+      "hits": {
+        "lexical": true,
+        "learned": false,
+        "production": false
+      }
+    },
+    {
+      "document": "ne555",
+      "question": "NE555 pin configuration",
+      "expected": [
+        3
+      ],
+      "ranks": {
+        "lexical": [
+          2,
+          3,
+          1
+        ],
+        "learned": [
+          2,
+          3,
+          18
+        ],
+        "production": [
+          2,
+          3,
+          1
+        ]
+      },
+      "hits": {
+        "lexical": true,
+        "learned": true,
+        "production": true
+      }
+    },
+    {
+      "document": "ne555",
+      "question": "NE555 absolute maximum supply voltage",
+      "expected": [
+        4
+      ],
+      "ranks": {
+        "lexical": [
+          4,
+          2,
+          19
+        ],
+        "learned": [
+          4,
+          2,
+          19
+        ],
+        "production": [
+          3,
+          2,
+          4
+        ]
+      },
+      "hits": {
+        "lexical": true,
+        "learned": true,
+        "production": true
+      }
+    },
+    {
+      "document": "ne555",
+      "question": "NE555 operating free air temperature",
+      "expected": [
+        4
+      ],
+      "ranks": {
+        "lexical": [
+          4,
+          9,
+          1
+        ],
+        "learned": [
+          4,
+          9,
+          7
+        ],
+        "production": [
+          4,
+          4,
+          9
+        ]
+      },
+      "hits": {
+        "lexical": true,
+        "learned": true,
+        "production": true
+      }
+    },
+    {
+      "document": "ne555",
+      "question": "NE555 thermal resistance",
+      "expected": [
+        5
+      ],
+      "ranks": {
+        "lexical": [
+          5,
+          2,
+          19
+        ],
+        "learned": [
+          5,
+          2,
+          19
+        ],
+        "production": [
+          5,
+          5,
+          1
+        ]
+      },
+      "hits": {
+        "lexical": true,
+        "learned": true,
+        "production": true
+      }
+    },
+    {
+      "document": "ne555",
+      "question": "NE555 control voltage open circuit",
+      "expected": [
+        6
+      ],
+      "ranks": {
+        "lexical": [
+          1,
+          6,
+          12
+        ],
+        "learned": [
+          6,
+          1,
+          15
+        ],
+        "production": [
+          12,
+          6,
+          3
+        ]
+      },
+      "hits": {
+        "lexical": true,
+        "learned": true,
+        "production": true
+      }
+    },
+    {
+      "document": "ne555",
+      "question": "NE555 switching characteristics",
+      "expected": [
+        7
+      ],
+      "ranks": {
+        "lexical": [
+          2,
+          7,
+          19
+        ],
+        "learned": [
+          2,
+          7,
+          19
+        ],
+        "production": [
+          2,
+          19,
+          19
+        ]
+      },
+      "hits": {
+        "lexical": true,
+        "learned": true,
+        "production": false
+      }
+    },
+    {
+      "document": "sn74hc00",
+      "question": "SN74HC00 operating voltage range",
+      "expected": [
+        1
+      ],
+      "ranks": {
+        "lexical": [
+          1,
+          4,
+          5
+        ],
+        "learned": [
+          1,
+          12,
+          7
+        ],
+        "production": [
+          1,
+          4,
+          5
+        ]
+      },
+      "hits": {
+        "lexical": true,
+        "learned": true,
+        "production": true
+      }
+    },
+    {
+      "document": "sn74hc00",
+      "question": "SN74HC00 operating temperature range",
+      "expected": [
+        1
+      ],
+      "ranks": {
+        "lexical": [
+          1,
+          4,
+          5
+        ],
+        "learned": [
+          1,
+          7,
+          5
+        ],
+        "production": [
+          1,
+          4,
+          4
+        ]
+      },
+      "hits": {
+        "lexical": true,
+        "learned": true,
+        "production": true
+      }
+    },
+    {
+      "document": "sn74hc00",
+      "question": "SN74HC00 pin configuration",
+      "expected": [
+        3
+      ],
+      "ranks": {
+        "lexical": [
+          2,
+          3,
+          12
+        ],
+        "learned": [
+          3,
+          2,
+          20
+        ],
+        "production": [
+          2,
+          3,
+          1
+        ]
+      },
+      "hits": {
+        "lexical": true,
+        "learned": true,
+        "production": true
+      }
+    },
+    {
+      "document": "sn74hc00",
+      "question": "SN74HC00 absolute maximum supply voltage",
+      "expected": [
+        4
+      ],
+      "ranks": {
+        "lexical": [
+          4,
+          11,
+          12
+        ],
+        "learned": [
+          11,
+          4,
+          12
+        ],
+        "production": [
+          2,
+          4,
+          14
+        ]
+      },
+      "hits": {
+        "lexical": true,
+        "learned": true,
+        "production": true
+      }
+    },
+    {
+      "document": "sn74hc00",
+      "question": "SN74HC00 thermal resistance",
+      "expected": [
+        5
+      ],
+      "ranks": {
+        "lexical": [
+          5,
+          9,
+          12
+        ],
+        "learned": [
+          5,
+          9,
+          12
+        ],
+        "production": [
+          5,
+          2,
+          11
+        ]
+      },
+      "hits": {
+        "lexical": true,
+        "learned": true,
+        "production": true
+      }
+    },
+    {
+      "document": "sn74hc00",
+      "question": "SN74HC00 propagation delay",
+      "expected": [
+        6,
+        8
+      ],
+      "ranks": {
+        "lexical": [
+          6,
+          8,
+          1
+        ],
+        "learned": [
+          6,
+          8,
+          10
+        ],
+        "production": [
+          6,
+          1,
+          2
+        ]
+      },
+      "hits": {
+        "lexical": true,
+        "learned": true,
+        "production": true
+      }
+    },
+    {
+      "document": "sn74hc00",
+      "question": "SN74HC00 input capacitance",
+      "expected": [
+        5,
+        6
+      ],
+      "ranks": {
+        "lexical": [
+          5,
+          6,
+          8
+        ],
+        "learned": [
+          9,
+          5,
+          6
+        ],
+        "production": [
+          9,
+          11,
+          12
+        ]
+      },
+      "hits": {
+        "lexical": true,
+        "learned": true,
+        "production": false
+      }
+    },
+    {
+      "document": "sn74hc00",
+      "question": "SN74HC00 function table",
+      "expected": [
+        10
+      ],
+      "ranks": {
+        "lexical": [
+          9,
+          10,
+          1
+        ],
+        "learned": [
+          10,
+          9,
+          1
+        ],
+        "production": [
+          10,
+          2,
+          2
+        ]
+      },
+      "hits": {
+        "lexical": true,
+        "learned": true,
+        "production": true
+      }
+    }
+  ]
+}

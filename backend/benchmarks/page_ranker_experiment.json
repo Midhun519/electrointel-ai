@@ -1,0 +1,164 @@
+{
+  "trainingDocument": "LM358B",
+  "heldOutDocument": "ATmega328P",
+  "weights": [
+    -2.995909206491279,
+    1.3299581134766132,
+    0.6146043144192163,
+    0.7965248517112373,
+    0.8657700573050106,
+    -0.2618203062025099
+  ],
+  "featureVersion": 1,
+  "baselineHits": 7,
+  "learnedHits": 8,
+  "total": 8,
+  "baseline": [
+    {
+      "question": "ATmega328P operating voltage",
+      "top3": [
+        2,
+        4,
+        26
+      ],
+      "hit": true
+    },
+    {
+      "question": "ATmega328P speed grade 16 MHz",
+      "top3": [
+        2,
+        6,
+        260
+      ],
+      "hit": true
+    },
+    {
+      "question": "ATmega328P programmable IO lines",
+      "top3": [
+        2,
+        7,
+        173
+      ],
+      "hit": true
+    },
+    {
+      "question": "ATmega328P ADC resolution",
+      "top3": [
+        35,
+        205,
+        208
+      ],
+      "hit": true
+    },
+    {
+      "question": "ATmega328P pin descriptions VCC ground",
+      "top3": [
+        4,
+        3,
+        62
+      ],
+      "hit": true
+    },
+    {
+      "question": "ATmega328P 16 bit timer counter",
+      "top3": [
+        1,
+        44,
+        49
+      ],
+      "hit": true
+    },
+    {
+      "question": "ATmega328P AVR RISC architecture processing speed",
+      "top3": [
+        6,
+        1,
+        7
+      ],
+      "hit": true
+    },
+    {
+      "question": "ATmega328P flash program memory size",
+      "top3": [
+        10,
+        229,
+        239
+      ],
+      "hit": false
+    }
+  ],
+  "learned": [
+    {
+      "question": "ATmega328P operating voltage",
+      "top3": [
+        2,
+        262,
+        268
+      ],
+      "hit": true
+    },
+    {
+      "question": "ATmega328P speed grade 16 MHz",
+      "top3": [
+        2,
+        260,
+        285
+      ],
+      "hit": true
+    },
+    {
+      "question": "ATmega328P programmable IO lines",
+      "top3": [
+        2,
+        173,
+        7
+      ],
+      "hit": true
+    },
+    {
+      "question": "ATmega328P ADC resolution",
+      "top3": [
+        205,
+        265,
+        208
+      ],
+      "hit": true
+    },
+    {
+      "question": "ATmega328P pin descriptions VCC ground",
+      "top3": [
+        4,
+        62,
+        212
+      ],
+      "hit": true
+    },
+    {
+      "question": "ATmega328P 16 bit timer counter",
+      "top3": [
+        1,
+        89,
+        291
+      ],
+      "hit": true
+    },
+    {
+      "question": "ATmega328P AVR RISC architecture processing speed",
+      "top3": [
+        6,
+        1,
+        7
+      ],
+      "hit": true
+    },
+    {
+      "question": "ATmega328P flash program memory size",
+      "top3": [
+        245,
+        229,
+        10
+      ],
+      "hit": true
+    }
+  ]
+}

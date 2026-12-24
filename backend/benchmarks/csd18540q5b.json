@@ -1,0 +1,37 @@
+{
+  "name": "TI CSD18540Q5B datasheet evidence retrieval",
+  "source": "https://www.ti.com/lit/ds/symlink/csd18540q5b.pdf",
+  "top_k": 3,
+  "cases": [
+    {
+      "id": "drain_source_voltage",
+      "question": "What is the drain-source voltage rating?",
+      "expected_pages": [1],
+      "expected_terms": ["vds", "60"]
+    },
+    {
+      "id": "continuous_drain_current",
+      "question": "What is the maximum continuous drain current?",
+      "expected_pages": [1],
+      "expected_terms": ["continuous", "drain", "current"]
+    },
+    {
+      "id": "rds_on_test_condition",
+      "question": "What is RDS(on) at VGS 4.5 V?",
+      "expected_pages": [1, 3],
+      "expected_terms": ["resistance", "4.5"]
+    },
+    {
+      "id": "total_gate_charge",
+      "question": "What is the total gate charge at 10 V?",
+      "expected_pages": [1, 3],
+      "expected_terms": ["qg", "41"]
+    },
+    {
+      "id": "package_style",
+      "question": "What package does this MOSFET use?",
+      "expected_pages": [1],
+      "expected_terms": ["son", "5-mm", "6-mm"]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+backend/data/**
+**/__pycache__/**
+**/.venv/**
+**/node_modules/**
+**/.pytest_cache/**
+backend/benchmarks/independent_pdfs/**
